@@ -1,0 +1,5 @@
+<%@ include file="header.jspf" %>
+<div class="heading"><div><p class="eyebrow">PATIENT FLOW</p><h1>Live queue</h1><p class="muted">Manage today's visits or review another date.</p></div><label class="inline"><input id="auto-refresh" type="checkbox"> Refresh every 10 seconds</label></div>
+<%@ include file="filters.jspf" %><%@ include file="counts.jspf" %>
+<div class="queue-focus"><section class="panel"><h2>In consultation</h2><% for(var a:View.rows(request,"current")){ %><p><strong>#<%=a.get("token")%></strong> · <%=View.h(a.get("doctor_name"))%></p><% }if(View.rows(request,"current").isEmpty()){ %><p class="muted">No current visits.</p><% } %></section><section class="panel"><h2>Next waiting token</h2><% for(var a:View.rows(request,"next")){ %><p><strong>#<%=a.get("token")%></strong> · <%=View.h(a.get("doctor_name"))%></p><% }if(View.rows(request,"next").isEmpty()){ %><p class="muted">No waiting patients.</p><% } %></section></div>
+<%@ include file="queue-table.jspf" %><%@ include file="footer.jspf" %>

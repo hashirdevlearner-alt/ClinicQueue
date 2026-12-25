@@ -1,0 +1,3 @@
+<%@ include file="header.jspf" %>
+<section class="login-card"><div class="brand login-brand">✚ ClinicQueue<span>FRONT DESK SYSTEM</span></div><p class="eyebrow">STAFF ACCESS</p><h1>Welcome back</h1><p class="muted">Sign in to manage doctors, appointments and the patient queue.</p><form method="post" action="<%=base%>/app" class="stack"><input type="hidden" name="csrf" value="<%=csrf%>"><input type="hidden" name="action" value="login"><label>Username<input name="username" required maxlength="60" autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button>Sign in</button></form><p class="muted small">Authorized clinic staff only.</p></section>
+<%@ include file="footer.jspf" %>

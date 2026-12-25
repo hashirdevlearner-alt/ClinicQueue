@@ -1,0 +1,28 @@
+# Maven build files
+target/
+*.class
+*.war
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.local.properties
+setup-db-user.sql
+
+# Database backups
+*.bak
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Windows files
+Thumbs.db
+Desktop.ini
